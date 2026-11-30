@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  /* Brand palette */
+  --color-ink: #252525;         /* Heading color */
+  --color-ink-dark: #151515;
+  --color-primary: #2E7D32;     /* Green */
+  --color-primary-dark: #245f27;
+  --color-gold: #FFA726;        /* Gold */
+  --color-gold-light: #ffcc80;
+  --color-palm: #2E7D32;        /* Secondary green (aligned with primary) */
+  --color-palm-light: #4c9950;
+  --color-paper: #f7f8f9;
+  --color-slate: #666666;       /* Body text color */
+  --color-mist: #e4e7ea;
+
+  --radius-xl: 0.75rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-slate);
+  background: var(--color-paper);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.kente-rule {
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-gold) 0 18px,
+    var(--color-palm) 18px 36px,
+    var(--color-ink) 36px 54px
+  );
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
